@@ -1,0 +1,2 @@
+INSERT INTO RECRUITER (id, name, company, email, password) VALUES (1, 'Acme Recruiter', 'Acme Inc', 'recruiter@example.com', '$2a$10$wY1N6x8qgUOa7Gx1G6qAqO3G1zQJYbQe3Y4e5u6B1F9Kq/0Yf1Gdq');
+INSERT INTO CANDIDATE (id, name, email, password, experience, skills, location) VALUES (1, 'John Candidate', 'candidate@example.com', '$2a$10$wY1N6x8qgUOa7Gx1G6qAqO3G1zQJYbQe3Y4e5u6B1F9Kq/0Yf1Gdq', '2 years', 'Java,Spring', 'Kolkata');
